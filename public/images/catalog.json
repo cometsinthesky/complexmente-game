@@ -1,0 +1,26 @@
+{
+  "df": {
+    "file": "df-smoke.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153295/safires_epc_20240903_lrg.jpg?fit=clip&h=150&w=150",
+    "credit": "NASA Earth Observatory / Michala Garrison, DSCOVR EPIC, 03/09/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/smoke-fills-south-american-skies-153295/"
+  },
+  "amazonia": {
+    "file": "amazonia.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153175/amazon_deforestation_amo_20240804_lrg.jpg?fit=clip&h=150&w=150",
+    "credit": "NASA Earth Observatory / Michala Garrison, MODIS, 04/08/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/fires-rage-along-brazils-deforestation-frontier-153175/"
+  },
+  "pantanal": {
+    "file": "pantanal.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152925/pantanalfires_amo_20240609_lrg.jpg?fit=clip&h=150&w=150",
+    "credit": "NASA Earth Observatory / Michala Garrison, MODIS, 09/06/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/early-fires-in-brazils-pantanal-152925/"
+  },
+  "pampa": {
+    "file": "porto-alegre.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152795/portoalegre_oli_20240508_lrg.jpg?fit=clip&h=150&w=150",
+    "credit": "NASA Earth Observatory / Wanmei Liang, Landsat, 08/05/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/floods-engulf-porto-alegre-152795/"
+  }
+}

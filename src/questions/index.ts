@@ -1,0 +1,1 @@
+import {fundamental} from './fundamental';import {medio} from './medio';import {graduacao} from './graduacao';export const questions=[...fundamental,...medio,...graduacao];
