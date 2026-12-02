@@ -1,11 +1,3 @@
-# ComplexMente 2.0 — Territórios do Futuro
-
-Versão experimental em TypeScript. Para executar: `npm install`, `npm run images`, `npm run dev`. Para validar tipos e gerar distribuição: `npm run build`. Build e testes de navegador ainda não verificados. Consulte [guia CTSA](docs/CTSA-v2.md). O download de imagens depende da disponibilidade das URLs e da revisão dos créditos. A versão original permanece em main.
-
-## Documentação histórica da versão 1
-
-As regras abaixo referem-se à versão anterior.
-
 # ComplexMente
 
 ## Jogo de Decisões e Conexões entre Ciência, Tecnologia, Sociedade e Ambiente (CTSA)

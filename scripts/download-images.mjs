@@ -1,3 +1,0 @@
-import {readFile,writeFile} from 'node:fs/promises';
-const catalog=JSON.parse(await readFile(new URL('../public/images/catalog.json',import.meta.url),'utf8'));
-for(const item of Object.values(catalog)){try{const url=new URL(item.url);url.searchParams.set('h','900');url.searchParams.set('w','1200');const r=await fetch(url);if(!r.ok||!r.headers.get('content-type')?.startsWith('image/'))throw Error('HTTP '+r.status);await writeFile(new URL('../public/images/'+item.file,import.meta.url),Buffer.from(await r.arrayBuffer()));console.log(item.file);}catch(e){console.error(item.file,e.message);process.exitCode=1;}}
