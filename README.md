@@ -26,7 +26,7 @@ colaborativa de um Dossiê Climático.
 **Instituição:** Universidade de Brasília - UnB  
 **Ano:** 2026  
 **Versão:** V2 (2.7.0)  
-**Código-fonte:** [Branch v2](https://github.com/cometsinthesky/complexmente-game/tree/v2)
+**Código-fonte:** [Baixar código fonte](https://github.com/cometsinthesky/complexmente-game/archive/refs/heads/main.zip)
 
 ### Características da versão V2
 
