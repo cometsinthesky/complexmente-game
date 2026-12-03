@@ -1,0 +1,44 @@
+{
+  "df": {
+    "file": "df-smoke.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153295/safires_epc_20240903_lrg.jpg?fit=clip&h=1440&w=2560",
+    "credit": "NASA Earth Observatory / Michala Garrison, DSCOVR EPIC, 03/09/2024 • fumaça na América do Sul",
+    "source": "https://science.nasa.gov/earth/earth-observatory/smoke-fills-south-american-skies-153295/",
+    "theme": "df"
+  },
+  "amazonia": {
+    "file": "amazonia.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153175/amazon_deforestation_amo_20240804_lrg.jpg?fit=clip&h=1440&w=2560",
+    "credit": "NASA Earth Observatory / Michala Garrison, MODIS, 04/08/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/fires-rage-along-brazils-deforestation-frontier-153175/",
+    "theme": "amazonia"
+  },
+  "pampa": {
+    "file": "porto-alegre.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152795/portoalegre_oli_20240508_lrg.jpg?fit=clip&h=1440&w=2560",
+    "credit": "NASA Earth Observatory / Wanmei Liang, Landsat, 08/05/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/floods-engulf-porto-alegre-152795/",
+    "theme": "pampa"
+  },
+  "sol24": {
+    "file": "solimoes-2024.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153447/solimoesriver_oli2_20240921.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/intense-widespread-drought-grips-south-america-153447/",
+    "credit": "NASA Earth Observatory / Landsat, 21/09/2024",
+    "theme": "amazonia"
+  },
+  "panAfter": {
+    "file": "pantanal-junho.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152925/pantanalfires_oli2_20240611.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/early-fires-in-brazils-pantanal-152925/",
+    "credit": "NASA Earth Observatory / Landsat, 11/06/2024, falsa cor",
+    "theme": "pantanal"
+  },
+  "rio23": {
+    "file": "rio-negro-2023.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151961/rionegro_oli_2023276.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/drought-on-the-rio-negro-151961/",
+    "credit": "NASA Earth Observatory / Landsat 8, 03/10/2023",
+    "theme": "amazonia"
+  }
+}
