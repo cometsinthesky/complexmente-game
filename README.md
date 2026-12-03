@@ -641,9 +641,9 @@ como registros comparativos quando aplicável.
 
 ---
 
-## 12. Dinâmica sugerida para o doutorado
+## 12. Dinâmica sugerida aplicação em sala de aula e contextos educacionais
 
-A dinâmica também pode ser adaptada ao Ensino Fundamental,
+A dinâmica pode ser utilizada no Ensino Fundamental,
 Ensino Médio, Graduação e formação de professores.
 
 ### Abertura - 5 minutos
