@@ -151,8 +151,12 @@ complexmente-game/
 └── dist/
 ```
 
-A versão original permanece na branch `main`.
-A versão V2 é mantida na branch `v2`.
+A versão V2 do ComplexMente é mantida na branch `main`,
+que contém o código-fonte completo do projeto.
+
+A versão compilada para publicação web (pasta `dist`)
+é mantida na branch `gh-pages`, responsável pela
+disponibilização do jogo no GitHub Pages.
 
 ---
 
