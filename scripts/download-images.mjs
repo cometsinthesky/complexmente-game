@@ -1,0 +1,4 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+const root=new URL('../public/images/',import.meta.url);
+let failed=0;
+for(const folder of ['', 'backgrounds/']){const dir=new URL(folder,root);await mkdir(dir,{recursive:true});const data=JSON.parse(await readFile(new URL('catalog.json',dir),'utf8'));for(const item of Object.values(data)){if(item.externalOnly){console.log('Referência remota:',item.file);continue;}try{const r=await fetch(item.url,{signal:AbortSignal.timeout(30000)});if(!r.ok||!r.headers.get('content-type')?.startsWith('image/'))throw Error('HTTP '+r.status);await writeFile(new URL(item.file,dir),Buffer.from(await r.arrayBuffer()));console.log('OK',folder+item.file);}catch(e){failed++;console.error('FALHA',folder+item.file,e.message);}}}if(failed)process.exitCode=1;

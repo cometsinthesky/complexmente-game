@@ -1,0 +1,268 @@
+{
+  "df": {
+    "file": "df-smoke.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153295/safires_epc_20240903_lrg.jpg?fit=clip&h=1440&w=2560",
+    "credit": "NASA Earth Observatory / Michala Garrison, DSCOVR EPIC, 03/09/2024 • fumaça na América do Sul",
+    "source": "https://science.nasa.gov/earth/earth-observatory/smoke-fills-south-american-skies-153295/",
+    "theme": "df"
+  },
+  "amazonia": {
+    "file": "amazonia.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153175/amazon_deforestation_amo_20240804_lrg.jpg?fit=clip&h=1440&w=2560",
+    "credit": "NASA Earth Observatory / Michala Garrison, MODIS, 04/08/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/fires-rage-along-brazils-deforestation-frontier-153175/",
+    "theme": "amazonia"
+  },
+  "pantanal": {
+    "file": "pantanal.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152925/pantanalfires_amo_20240609_lrg.jpg?fit=clip&h=1440&w=2560",
+    "credit": "NASA Earth Observatory / Michala Garrison, MODIS, 09/06/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/early-fires-in-brazils-pantanal-152925/",
+    "theme": "pantanal"
+  },
+  "pampa": {
+    "file": "porto-alegre.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152795/portoalegre_oli_20240508_lrg.jpg?fit=clip&h=1440&w=2560",
+    "credit": "NASA Earth Observatory / Wanmei Liang, Landsat, 08/05/2024",
+    "source": "https://science.nasa.gov/earth/earth-observatory/floods-engulf-porto-alegre-152795/",
+    "theme": "pampa"
+  },
+  "rio22": {
+    "file": "rio-negro-2022.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151961/rionegro_oli2_2022281.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/drought-on-the-rio-negro-151961/",
+    "credit": "NASA Earth Observatory / Landsat 9, 08/10/2022",
+    "theme": "amazonia"
+  },
+  "rio23": {
+    "file": "rio-negro-2023.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/151000/151961/rionegro_oli_2023276.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/drought-on-the-rio-negro-151961/",
+    "credit": "NASA Earth Observatory / Landsat 8, 03/10/2023",
+    "theme": "amazonia"
+  },
+  "panBefore": {
+    "file": "pantanal-maio.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152925/pantanalfires_oli_20240502.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/early-fires-in-brazils-pantanal-152925/",
+    "credit": "NASA Earth Observatory / Landsat, 02/05/2024, falsa cor",
+    "theme": "pantanal"
+  },
+  "panAfter": {
+    "file": "pantanal-junho.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152925/pantanalfires_oli2_20240611.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/early-fires-in-brazils-pantanal-152925/",
+    "credit": "NASA Earth Observatory / Landsat, 11/06/2024, falsa cor",
+    "theme": "pantanal"
+  },
+  "floodRegional": {
+    "file": "rs-inundacao-regional.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/152000/152795/portoalegre_amo_20240506_lrg.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/floods-engulf-porto-alegre-152795/",
+    "credit": "NASA Earth Observatory / Wanmei Liang, MODIS, abril–maio 2024",
+    "theme": "pampa"
+  },
+  "sol21": {
+    "file": "solimoes-2021.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153447/solimoesriver_oli_20210921.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/intense-widespread-drought-grips-south-america-153447/",
+    "credit": "NASA Earth Observatory / Landsat, 21/09/2021",
+    "theme": "amazonia"
+  },
+  "sol24": {
+    "file": "solimoes-2024.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/153000/153447/solimoesriver_oli2_20240921.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/intense-widespread-drought-grips-south-america-153447/",
+    "credit": "NASA Earth Observatory / Landsat, 21/09/2024",
+    "theme": "amazonia"
+  },
+  "prevfogo": {
+    "file": "prevfogo-para-2026.png",
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/icmbio-mobiliza-equipes-e-aeronaves-para-combater-incendios-florestais-no-oeste-do-para/Site31.png/@@images/8c757482-377e-4f59-b5ec-b5cdc9b2f7ca.png",
+    "source": "https://www.gov.br/icmbio/pt-br/assuntos/noticias/icmbio-mobiliza-equipes-e-aeronaves-para-combater-incendios-florestais-no-oeste-do-para",
+    "credit": "Guto Dauster / Ibama, novembro de 2026",
+    "theme": "prevfogo",
+    "externalOnly": true
+  },
+  "dragas": {
+    "file": "pf-ibama-madeira-2026.jpg",
+    "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/09/pf-e-ibama-combatem-garimpo-ilegal-e-destroem-22-dragas-no-amazonas/whatsapp-image-2026-09-28-at-10-16-08.jpeg/@@images/ad2cd74c-6165-4669-8147-72cab820342c.jpeg",
+    "source": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/09/pf-e-ibama-combatem-garimpo-ilegal-e-destroem-22-dragas-no-amazonas",
+    "credit": "Divulgação / Polícia Federal, 28/09/2026",
+    "theme": "dragas",
+    "externalOnly": true
+  },
+  "pistas": {
+    "file": "ibama-roraima-2026.jpg",
+    "url": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-desativa-garimpo-ilegal-em-unidades-de-conservacao-federais-e-terras-indigenas-em-roraima/dois-helicopteros-do-ibama-estao-pousados-em-area-de-vegetacao-que-sofreu-algum-tipo-de-erosao-ou-degradacao-ambiental-proximo-aos-helicopteros-ha-uma-margem-de-rio-alguns-agentes-do-ibama-circulam-no-local/@@images/3f47d57a-6c9d-4738-9014-1496d7b66e52.jpeg",
+    "source": "https://www.gov.br/ibama/pt-br/assuntos/noticias/2026/ibama-desativa-garimpo-ilegal-em-unidades-de-conservacao-federais-e-terras-indigenas-em-roraima/",
+    "credit": "Divulgação / Ibama, 04/11/2026",
+    "theme": "pistas",
+    "externalOnly": true
+  },
+  "jaguari13": {
+    "file": "jaguari13.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/84000/84564/saopaulo_oli_2013228.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/drought-shrinking-sao-paulo-reservoirs-84564/",
+    "credit": "NASA Earth Observatory / Jesse Allen, Landsat 8 • Reservatório Jaguari, SP, 16/08/2013 (comparação de escassez hídrica, não Caatinga)",
+    "theme": "comparacao-hidrica"
+  },
+  "jaguari14": {
+    "file": "jaguari14.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/84000/84564/saopaulo_oli_2014215.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/drought-shrinking-sao-paulo-reservoirs-84564/",
+    "credit": "NASA Earth Observatory / Jesse Allen, Landsat 8 • Reservatório Jaguari, SP, 03/08/2014 (comparação de escassez hídrica, não Caatinga)",
+    "theme": "comparacao-hidrica"
+  },
+  "redtide": {
+    "file": "redtide.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/149000/149316/brazil_amo_2021360.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/red-tide-off-rio-149316/",
+    "credit": "NASA Earth Observatory / Lauren Dauphin, MODIS-Aqua, 26/12/2021 • Cor natural - floração de fitoplâncton no litoral do RJ, comparação de qualidade hídrica; não comprova contaminação por esgoto.",
+    "theme": "comparacao-agua"
+  },
+  "rioCoast": {
+    "file": "rioCoast.jpg",
+    "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/149000/149316/brazilchla_amo_2021360.jpg?fit=clip&h=1440&w=2560",
+    "source": "https://science.nasa.gov/earth/earth-observatory/red-tide-off-rio-149316/",
+    "credit": "NASA Earth Observatory / Lauren Dauphin, MODIS-Aqua, 26/12/2021 • Concentração de clorofila-a em falsa cor - floração de fitoplâncton no litoral do RJ, comparação de qualidade hídrica; não comprova contaminação por esgoto.",
+    "theme": "comparacao-agua"
+  },
+  "nuclearTreaty": {
+    "file": "nuclear-treaty-2017.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Prohibition_of_Nuclear_Weapons_Philippines_UN_signing.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Prohibition_of_Nuclear_Weapons_Philippines_UN_signing.jpg",
+    "credit": "Karl Norman Alonzo / Presidential Communications Office (Filipinas), 20/09/2017 • assinatura do tratado de proibição de armas nucleares; domínio público (Filipinas).",
+    "theme": "nuclear"
+  },
+  "nuclearMeeting": {
+    "file": "nuclear-meeting-2016.jpg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/UN_working_group_on_nuclear_disarmament%2C_May_2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:UN_working_group_on_nuclear_disarmament,_May_2016.jpg",
+    "credit": "ICAN-Australia, 12/05/2016 • reunião sobre desarmamento nuclear em Genebra. CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/).",
+    "theme": "nuclear",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "covidE": {
+    "file": "covidE.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/COVID-19_vaccination_campaign_in_Brazil_(2021)_E.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:COVID-19_vaccination_campaign_in_Brazil_(2021)_E.jpg",
+    "credit": "Governo do Estado de São Paulo, 17/01/2021 - início da vacinação contra COVID-19 no estado; CC BY 2.0.",
+    "theme": "pandemia",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "covidF": {
+    "file": "covidF.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/COVID-19_vaccination_campaign_in_Brazil_(2021)_F.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:COVID-19_vaccination_campaign_in_Brazil_(2021)_F.jpg",
+    "credit": "Governo do Estado de São Paulo, janeiro de 2021 - campanha de vacinação; CC BY 2.0.",
+    "theme": "pandemia",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "aedes": {
+    "file": "aedes.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aedes_aegypti_mosquito.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_mosquito.jpg",
+    "credit": "Johnragai-Moment Catcher - Aedes aegypti, CC BY 2.0.",
+    "theme": "dengue",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "aedesCDC": {
+    "file": "aedesCDC.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Aedes_aegypti_during_blood_meal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Aedes_aegypti_during_blood_meal.jpg",
+    "credit": "James Gathany / CDC - fêmea de Aedes aegypti; domínio público.",
+    "theme": "dengue"
+  },
+  "leptoMic": {
+    "file": "leptoMic.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leptospira_scanning_micrograph.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leptospira_scanning_micrograph.jpg",
+    "credit": "CDC - micrografia eletrônica de Leptospira; consulte os créditos originais.",
+    "theme": "lepto"
+  },
+  "leptoMic2": {
+    "file": "leptoMic2.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Leptospira_sp._bacteria.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Leptospira_sp._bacteria.jpg",
+    "credit": "CDC / PHIL - micrografia de Leptospira; consulte os créditos originais.",
+    "theme": "lepto"
+  },
+  "grevePao": {
+    "file": "grevePao.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Escassez_pao_greve_caminhoneiros_2018.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Escassez_pao_greve_caminhoneiros_2018.jpg",
+    "credit": "Lechatjaune - desabastecimento de pão em Porto Alegre, maio de 2018; CC BY-SA 4.0.",
+    "theme": "greve",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "ferrugem": {
+    "file": "ferrugem.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Soybean_rust.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Soybean_rust.jpg",
+    "credit": "Christine Stone / USDA ARS - ferrugem da soja; domínio público.",
+    "theme": "soja"
+  },
+  "sarampoVirus": {
+    "file": "sarampoVirus.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Measlesvirus.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Measlesvirus.jpg",
+    "credit": "CDC / NIAID - micrografia do vírus do sarampo, colorização científica.",
+    "theme": "sarampo"
+  },
+  "h5monitor": {
+    "file": "h5monitor.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Influenza_A_virus_subtype_H5N1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Influenza_A_virus_subtype_H5N1.jpg",
+    "credit": "CDC - monitoramento de influenza A em águas residuais, 2025; domínio público.",
+    "theme": "aviaria"
+  },
+  "botoFoto": {
+    "file": "botoFoto.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inia_geoffrensis_Peruvian_Amazon_0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Inia_geoffrensis_Peruvian_Amazon_0.jpg",
+    "credit": "Allen Sheffield - boto na Amazônia peruana, 2014; CC BY 2.0; registro comparativo, não mortandade de Tefé.",
+    "theme": "botos",
+    "license": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "mandiocaSint": {
+    "file": "mandiocaSint.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Symptoms_of_cassava_witches%E2%80%99_broom_disease_(French_Guiana).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Symptoms_of_cassava_witches%E2%80%99_broom_disease_(French_Guiana).jpg",
+    "credit": "Pardo et al., New Disease Reports 50 (2024), doi:10.1002/ndr2.70002 - sintomas na Guiana Francesa, comparação fitossanitária; CC BY 4.0.",
+    "theme": "mandioca",
+    "license": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "oleoPraia": {
+    "file": "oleoPraia.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%93leo_no_Nordeste_-_Brasil_2019.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%C3%93leo_no_Nordeste_-_Brasil_2019.jpg",
+    "credit": "Joyca Farias / Greenpeace, 28/10/2019 - óleo no litoral do Nordeste; consulte licença na fonte.",
+    "theme": "oleo"
+  },
+  "botoZoo": {
+    "file": "botoZoo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Inia.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Inia.jpg",
+    "credit": "Dennis Otten - boto no zoológico de Duisburg, 2006, imagem comparativa de espécie; CC BY-SA 3.0.",
+    "theme": "botos",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "canoasFlood": {
+    "file": "canoasFlood.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/05.05.2024_-_Sobrevoo_das_%C3%A1reas_afetadas_pelas_chuvas_em_Canoas_(53699607292).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:05.05.2024_-_Sobrevoo_das_%C3%A1reas_afetadas_pelas_chuvas_em_Canoas_(53699607292).jpg",
+    "theme": "pampa",
+    "credit": "Registro de sobrevoo de Canoas, 05/05/2024 - áreas afetadas pelas enchentes; autor e licença na página original.",
+    "externalOnly": true
+  },
+  "rioEscola": {
+    "file": "rioEscola.jpg",
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rioeducacao.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rioeducacao.jpg",
+    "theme": "comparacao-educacao",
+    "credit": "Andrevruas - sinalização de escola pública no Rio de Janeiro; CC BY 3.0. Contexto educacional, não registro de confronto.",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "externalOnly": false
+  }
+}

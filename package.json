@@ -1,0 +1,16 @@
+{
+  "name": "complexmente-game",
+  "version": "2.7.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "images": "node scripts/download-images.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^6.4.0"
+  }
+}

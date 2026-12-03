@@ -1,0 +1,2 @@
+import type {Question} from '../types';import {fundamentalRevision} from './revision-fundamental';import {medioRevision} from './revision-medio';import {graduacaoRevision} from './revision-graduacao';const revised={...fundamentalRevision,...medioRevision,...graduacaoRevision};
+export function revise(q:Question):Question{const options=revised[q.id];if(!options)throw Error('Missing item revision '+q.id);return {...q,options:[...options],correct:0};}

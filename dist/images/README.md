@@ -1,0 +1,2 @@
+# Acervo documental
+As quatro imagens NASA têm crédito e link no catálogo. Execute npm run images para obter os JPEGs locais; o jogo tenta o arquivo local e depois a miniatura remota. Não redistribua fotografias de jornais, Greenpeace ou WWF sem licença específica. As imagens são evidências históricas, não fotografias das personagens fictícias. Consulte https://www.nasa.gov/nasa-brand-center/images-and-media/ antes de redistribuir.

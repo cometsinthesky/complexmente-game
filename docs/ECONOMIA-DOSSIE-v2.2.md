@@ -1,0 +1,5 @@
+# Economia e Dossiê Climático
+
+Cada equipe possui R$ 100 mil em cada um de quatro fundos vinculados: ambiente, saúde, justiça, confiança. Total R$ 400 mil e confiança própria 100/100. Indicadores compartilhados da engine anterior permanecem independentes. Acerto: +R$ 8 mil no fundo confiança, +4 confiança; erro: até -R$ 5 mil, -6 confiança. Sorte: +R$ 15–25 mil; azar: -R$ 12–24 mil. Investimento: R$ 1.200 por unidade positiva de efeito, com execução proporcional quando faltar saldo. O professor decide parecer e bônus de 60 pontos, R$ 15 mil, ambos ou nenhum. Todos os valores são fictícios, não custos públicos reais. Pontuação define vitória; saldo não é critério de vitória.
+
+Dossiês de todas as equipes são preenchidos em paralelo na mesma página (não há sincronização entre dispositivos), com exportação Markdown e JSON. Apresentações de 10 minutos, menor pontuação primeiro; empate em ordem de cadastro. Nomes ficam na sessão e exportações; use pseudônimos e consentimento. Fontes: [IBAMA-v2.2.md](IBAMA-v2.2.md). Compilação e testes ainda não verificados.
