@@ -148,7 +148,7 @@ complexmente-game/
 ├── scripts/
 │   └── download-images.mjs
 ├── docs/
-└── dist/                   # Distribuição gerada pelo Vite
+└── dist/
 ```
 
 A versão original permanece na branch `main`.
